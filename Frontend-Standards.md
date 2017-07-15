@@ -1,4 +1,4 @@
-*   Define 1 component per file, recommended to be less than 400 lines of code.
+##   Define 1 component per file, recommended to be less than 400 lines of code.
 
 _Why?_: One component per file promotes easier unit testing and mocking.
 
